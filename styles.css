@@ -1,0 +1,162 @@
+
+   *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7faf6; 
+    color: #2c3e29;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #2e5a27, #1e3d1a);
+    color: #ffffff;
+    padding: 3rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #a8e4a0;
+    font-weight: 300;
+}
+
+nav {
+    background-color: #1e3d1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    padding: 0.8rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.5rem 1.2rem;
+    margin: 0 0.5rem;
+    border-radius: 4px;
+    transition: all 0.3s ease; 
+}
+
+nav a:hover {
+    background-color: #2e5a27;
+    color: #a8e4a0;
+}
+
+.banner {
+    background-color: #e2ede2;
+    padding: 3.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 3px solid #8fbc8f;
+}
+
+.banner h2 {
+    color: #1e3d1a;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    max-width: 750px;
+    margin: 0 auto;
+    color: #4a5d47;
+}
+
+.container {
+    max-width: 950px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.secao {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 8px;
+    border-left: 5px solid #2e5a27; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease;
+}
+
+.secao:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.secao h2 {
+    color: #2e5a27;
+    font-size: 1.6rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+}
+
+.secao p {
+    font-size: 1.05rem;
+    color: #444444;
+    text-align: justify; 
+}
+
+
+.secao img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #1e3d1a;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    font-size: 0.95rem;
+    border-top: 4px solid #a8e4a0;
+}
+
+footer p {
+    margin: 0.4rem 0;
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 0.5rem 0;
+    }
+
+    nav a {
+        margin: 0.3rem 0;
+        width: 90%;
+        text-align: center;
+    }
+
+    .secao {
+        padding: 1.5rem;
+    }
+}
